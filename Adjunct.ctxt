@@ -1,0 +1,22 @@
+#BlueJ class context
+#Sun Dec 06 19:58:19 PST 2026
+comment0.target=Adjunct
+comment0.text=\r\n This class creates adjunct employees and calculates salary and returns their info with help from the parent classes.\r\n\r\n @author Jacob Ricketts\r\n @since 12/6/2026\r\n @version 1.0\r\n
+comment1.params=name year id hours hrRate
+comment1.target=Adjunct(java.lang.String, int, java.lang.String, double, double)
+comment1.text=\r\n Constructor to create an adjunct person\r\n
+comment2.target=java.lang.String toString()
+comment2.text=\r\n Returns employee info and hours, hourly rate and salary\r\n \r\n @return the employees information from the parent classes and their hourly rate, hours, and salary\r\n
+comment3.target=double getSalary()
+comment3.text=\r\n Returner for the salary which multiplies the hours and hourly rate\r\n \r\n @return the persons salary based off hours and hourly rate.\r\n
+comment4.target=double getHours()
+comment4.text=\r\n Returner for the hours\r\n \r\n @return how many hours they worked\r\n
+comment5.params=hours
+comment5.target=void setHours(double)
+comment5.text=\r\n Setter for the hours\r\n \r\n @param hours how many hours they worked\r\n
+comment6.target=double getHrRate()
+comment6.text=\r\n Returns the hourly rate of pay\r\n \r\n @return their pay rate per hour\r\n
+comment7.params=hrRate
+comment7.target=void setHrRate(double)
+comment7.text=\r\n Sets their hourly rate of pay\r\n \r\n @param hrRate how much money they are paid \r\n
+numComments=8

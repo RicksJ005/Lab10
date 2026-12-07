@@ -1,0 +1,17 @@
+#BlueJ class context
+#Sun Dec 06 19:58:26 PST 2026
+comment0.target=Person
+comment0.text=\r\n This class is the person class, which creates a person. The Employee class inherits from it.\r\n\r\n @author Jacob Ricketts\r\n @version 1.0\r\n @since 12/6/2026\r\n
+comment1.target=Person()
+comment1.text=\r\n Constructor for the Person's class\r\n
+comment2.params=name
+comment2.target=Person(java.lang.String)
+comment2.text=\r\n Constructor to create a person and set their name\r\n @param name the persons name\r\n
+comment3.params=name
+comment3.target=void setName(java.lang.String)
+comment3.text=\r\n Setter for the person's name\r\n \r\n @param name the person's name to be inputted\r\n
+comment4.target=java.lang.String getName()
+comment4.text=\r\n Returner for the person's name\r\n @return the person's name\r\n
+comment5.target=java.lang.String toString()
+comment5.text=\ \r\n Returns the persons name\r\n \r\n @return the person's name\r\n
+numComments=6
